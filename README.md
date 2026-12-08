@@ -1,4 +1,3 @@
-# noisy-speech-vad-whisper
 # Noisy Speech VAD + Whisper
 
 A Python pipeline for transcribing noisy speech audio using audio preprocessing, Voice Activity Detection (VAD), and OpenAI's Whisper.
