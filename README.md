@@ -19,3 +19,45 @@ noisy-speech-vad-whisper/
 ├── main.py               # VAD + Whisper transcription pipeline
 ├── requirements.txt      # Python dependencies
 └── venv/                 # Virtual environment
+ Virtual environment
+
+## Setup & Installation
+
+1. **Clone the repository:**
+   
+   git clone [https://github.com/](https://github.com/)<cheruku-rakshitha1>/noisy-speech-vad-whisper.git
+   cd noisy-speech-vad-whisper
+
+2. **Create and activate a virtual environment:**
+
+'python -m venv venv'
+# On Windows:
+.\venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
+
+3. **Install dependencies:**
+
+'pip install -r requirements.txt'
+
+**Usage**
+
+Place your input .wav file inside the audio/ folder as sample.wav.
+
+- Run the preprocessing script:
+
+'python preprocess.py'
+
+- Run the VAD and Whisper transcription pipeline:
+
+'python main.py'
+
+**Tech Stack**
+
+Python
+
+OpenAI Whisper
+
+Voice Activity Detection (VAD)
+
+SoundFile / NumPy
